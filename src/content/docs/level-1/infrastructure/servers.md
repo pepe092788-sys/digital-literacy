@@ -93,4 +93,6 @@ sidebar:
 
 ### さらに深く学ぶ
 
+- [仮想マシンとは](../../../level-2/infrastructure/virtual-machine/) — 物理コンピュータの資源を共有して独立した環境を作る仕組み
+
 - [Active Directory（AD）](../../../level-3/infrastructure/active-directory/) — ユーザーや端末を一元管理する仕組み
