@@ -54,6 +54,7 @@ export default defineConfig({
           items: [
             { label: '概要', slug: 'level-2' },
             { label: 'システム開発', collapsed: true, items: [{ autogenerate: { directory: 'level-2/development', collapsed: true } }] },
+            { label: 'インフラ', collapsed: true, items: [{ autogenerate: { directory: 'level-2/infrastructure', collapsed: true } }] },
             { label: '生成AI', collapsed: true, items: [{ autogenerate: { directory: 'level-2/ai', collapsed: true } }] },
           ],
         },
