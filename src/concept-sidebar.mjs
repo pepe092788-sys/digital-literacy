@@ -4,7 +4,7 @@ export const conceptGroups = [
   { label: "抽象化", slugs: ["level-1/programming/programming-language"] },
   { label: "構造化", slugs: ["level-1/data/data-types","level-2/ai/information-layout","level-2/development/development-process","level-3/information-design/front-matter"] },
   { label: "標準化", slugs: ["level-1/programming/languages-and-formats"] },
-  { label: "再利用", slugs: ["level-2/ai/skills"] },
+  { label: "再利用", slugs: ["level-2/ai/skills","level-2/development/blazor"] },
   { label: "最適化", slugs: ["level-1/history/computer-miniaturization"] },
   { label: "信頼と検証", slugs: ["level-1/security/multi-factor-authentication","level-1/security/passkey"] },
   { label: "管理", slugs: ["level-3/infrastructure/active-directory","level-2/development/cms","level-3/organization/data-management","level-3/organization/it-governance","level-3/organization/ai-governance"] },
