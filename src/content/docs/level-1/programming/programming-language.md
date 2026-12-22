@@ -158,5 +158,7 @@ Python、JavaScript、Java、C、C#……。プログラミング言語には、
 
 ### 関連する知識を学ぶ
 
+- [Blazor](../../../level-2/development/blazor/) — C#を使ったWebアプリケーション開発
+
 - [ソフトウェア品質](../../../level-2/development/software-quality/)
 - [機械学習](../../../level-2/ai/machine-learning/)

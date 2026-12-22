@@ -1,0 +1,53 @@
+---
+interface Props {
+  kind: 'counter' | 'quantity';
+}
+const { kind } = Astro.props;
+---
+<figure class="blazor-demo">
+  {kind === 'counter' ? (
+    <div data-blazor-counter>
+      <p>現在の数値：<output aria-live="polite">0</output></p>
+      <button type="button">増やす</button>
+    </div>
+  ) : (
+    <div data-blazor-quantity>
+      <p>単価：500円</p>
+      <label>数量 <input type="number" min="0" max="9999" step="1" value="1" /></label>
+      <p>合計：<output aria-live="polite">500</output> 円</p>
+    </div>
+  )}
+  <figcaption>動作イメージ（この教材サイトではJavaScriptで再現しています。実際のBlazorではありません。）</figcaption>
+</figure>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-blazor-counter]').forEach((demo) => {
+    const button = demo.querySelector('button');
+    const result = demo.querySelector('output');
+    if (!button || !result) return;
+    let count = 0;
+    button.addEventListener('click', () => {
+      result.value = String(++count);
+    });
+  });
+  document.querySelectorAll<HTMLElement>('[data-blazor-quantity]').forEach((demo) => {
+    const input = demo.querySelector('input');
+    const result = demo.querySelector('output');
+    if (!input || !result) return;
+    input.addEventListener('input', () => {
+      result.value = input.validity.valid && input.value !== ''
+        ? (input.valueAsNumber * 500).toLocaleString('ja-JP')
+        : '—';
+    });
+  });
+</script>
+
+<style>
+  .blazor-demo { border: 1px solid var(--sl-color-gray-5); border-radius: .5rem; padding: 1rem; margin-inline: 0; }
+  .blazor-demo p { margin: .3rem 0 .7rem; }
+  .blazor-demo output { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .blazor-demo button, .blazor-demo input { font: inherit; padding: .35rem .65rem; border: 1px solid var(--sl-color-gray-4); border-radius: .3rem; color: var(--sl-color-text); background: var(--sl-color-bg); }
+  .blazor-demo button { cursor: pointer; }
+  .blazor-demo input { width: 7rem; max-width: 100%; margin-inline-start: .5rem; }
+  .blazor-demo figcaption { color: var(--sl-color-gray-3); font-size: .8rem; margin-top: .8rem; }
+</style>
